@@ -1,6 +1,6 @@
 import time
 
-min_or_sec = int(input("Press 1 for minutes \n Press 2 for seconds \n"))
+min_or_sec = int(input("Press 1 for minutes\n Press 2 for seconds \n"))
 
 if min_or_sec == 1:
     time_remaining = int(input("Enter the number of minutes for the countdown timer: ")) * 60
